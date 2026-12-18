@@ -91,22 +91,6 @@ h2{font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:760}
 .foot a{display:inline-flex;align-items:center;min-height:44px}
 .footlinks{display:flex;gap:1.25rem}
 
-.mailbox{display:flex;flex-wrap:wrap;gap:.75rem}
-.contact{max-width:44rem;padding-block:clamp(2rem,6vw,4rem)}
-.contact .lead{margin-top:1rem}
-.cform{display:grid;gap:.45rem;margin-top:2rem}
-.cform label{font-weight:620;color:var(--ink);margin-top:.6rem}
-.cform .req{font-weight:450;color:var(--muted);font-size:.9rem}
-.cform input,.cform textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;min-height:48px;width:100%}
-.cform input:focus-visible,.cform textarea:focus-visible{outline:3px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
-.cform .hint{color:var(--muted);font-size:.92rem}
-.cform .trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.cform .btn{margin-top:.8rem;cursor:pointer;font:inherit;font-weight:650}
-.pv{margin-top:3rem;padding:1.5rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--r)}
-.pv h2{font-size:1.25rem}
-.pv p{margin-top:.7rem;font-size:.95rem}
-.backlinks{display:flex;gap:1.25rem;margin-top:2rem}
-.backlinks a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:1100px){.steps{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;min-height:0}
